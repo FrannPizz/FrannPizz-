@@ -1,8 +1,8 @@
 # Hi, I'm Francesco Pizzato 
 
-🎓 MSc Student in Computer Engineering – Artificial Intelligence & Robotics at University of Padova (UniPD)
+MSc Student in Computer Engineering – Artificial Intelligence & Robotics at University of Padova (UniPD)
 
-🤖 Passionate about **Large Language Models** and **Generative AI**
+Passionate about **Large Language Models** and **Generative AI**
 
 ---
 
@@ -21,6 +21,6 @@ Char-level LLM based on a Transformer decoder-only architecture, with voice and 
 
 ---
 
-## 📫 Connect with me
+## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Francesco%20Pizzato-blue?style=flat&logo=linkedin)](https://linkedin.com/in/pizzato-francesco)
