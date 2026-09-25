@@ -2,7 +2,7 @@
 
 MSc Student in Computer Engineering – Artificial Intelligence & Robotics at University of Padova (UniPD)
 
-Passionate about **Large Language Models** and **Generative AI**
+Passionate about **LLMs** and **Machine Learning**
 
 ---
 
